@@ -1,4 +1,6 @@
-# Northstar — React Login Demo
+# user-login-form
+
+## Northstar — React Login Demo
 
 A responsive client-side login-form demonstration built with Vite, React, and TypeScript. A valid form submission displays a separate User page with the entered email; signing out returns to the form.
 
